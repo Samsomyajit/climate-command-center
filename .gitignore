@@ -2,7 +2,8 @@ APIKEY
 .env
 .env.*
 !.env.example
-server/data/
+server/data/*
+!server/data/countries-110m.geojson
 data/
 node_modules/
 dist/

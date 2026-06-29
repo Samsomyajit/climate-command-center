@@ -10,6 +10,7 @@ const PORT = process.env.PORT || 8787;
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const rootDir = path.resolve(__dirname, '..');
+const mutableDataDir = process.env.CLIMATE_OPS_DATA_DIR || (process.env.VERCEL ? path.join('/tmp', 'climate-command-center-data') : path.join(rootDir, 'server', 'data'));
 
 app.use(cors());
 app.use(express.json());
@@ -185,11 +186,11 @@ const OPENROUTER_MODELS = unique([
   ...parseModelList(process.env.OPENROUTER_EXTRA_MODELS)
 ]).filter((model) => !parseModelList(process.env.OPENROUTER_DISABLED_MODELS).includes(model));
 
-const memoryPath = path.join(rootDir, 'server', 'data', 'chat-memory.json');
-const graphPath = path.join(rootDir, 'server', 'data', 'knowledge-graph.json');
-const agentRunsPath = path.join(rootDir, 'server', 'data', 'agent-runs.json');
-const eventStorePath = path.join(rootDir, 'server', 'data', 'event-store.json');
-const insightsPath = path.join(rootDir, 'server', 'data', 'actionable-insights.json');
+const memoryPath = path.join(mutableDataDir, 'chat-memory.json');
+const graphPath = path.join(mutableDataDir, 'knowledge-graph.json');
+const agentRunsPath = path.join(mutableDataDir, 'agent-runs.json');
+const eventStorePath = path.join(mutableDataDir, 'event-store.json');
+const insightsPath = path.join(mutableDataDir, 'actionable-insights.json');
 const countriesPath = path.join(rootDir, 'server', 'data', 'countries-110m.geojson');
 
 const AGENT_DEFINITIONS = [
@@ -4017,4 +4018,8 @@ app.use((req, res, next) => {
   res.sendFile(path.join(distDir, 'index.html'), (err) => err && next());
 });
 
-app.listen(PORT, () => console.log(`Climate Command Center API running on http://localhost:${PORT}`));
+if (!process.env.VERCEL) {
+  app.listen(PORT, () => console.log(`Climate Command Center API running on http://localhost:${PORT}`));
+}
+
+export default app;
