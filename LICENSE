@@ -1,0 +1,28 @@
+Proprietary License
+
+Copyright (c) 2026 Somyajit Chakraborty and Climate Sentinel OPS Ltd.
+All rights reserved.
+
+This repository and the Climate Command Center / Climate Sentinel OPS software,
+documentation, data-processing code, user interface, figures, reports, model
+orchestration logic and associated assets are proprietary.
+
+No permission is granted to copy, modify, publish, distribute, sublicense, sell,
+host as a service, reverse engineer, or create derivative works from this
+software or any substantial portion of it without prior written permission from
+Somyajit Chakraborty and Climate Sentinel OPS Ltd.
+
+Viewing the source code in this repository does not grant any license to use it
+for commercial, academic, operational, governmental, or public-warning purposes.
+
+The software is provided for authorized review and internal development only.
+It is experimental situational-awareness software and is not an official
+meteorological, hydrological, seismic, disaster-response, medical, legal, or
+financial advisory system.
+
+Third-party data, APIs, libraries, maps, model endpoints, trademarks and
+scientific references remain subject to their respective owners' licenses and
+terms of use.
+
+For licensing, collaboration, deployment, publication, or commercial use,
+contact the copyright holder.

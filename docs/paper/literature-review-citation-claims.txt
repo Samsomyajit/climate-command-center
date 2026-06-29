@@ -1,0 +1,5 @@
+Machine-learning weather models such as Pangu-Weather and GraphCast show that deep neural networks trained on global reanalysis data can produce skillful medium-range weather forecasts.
+Neural operators, Fourier neural operators and DeepONet provide a methodological basis for learning mappings between environmental forcing fields and regional response fields, which supports the proposed physics-ML surrogate branch.
+Deep generative precipitation nowcasting demonstrates that probabilistic deep learning can produce spatially coherent short-lead precipitation forecasts that are useful for expert decision-making.
+Graph networks provide a principled framework for typed relational reasoning over entities and edges, motivating the use of source-event-region-domain threat knowledge graphs.
+Source-grounded explanations and retrieval-constrained generation are necessary for climate-risk assistants because unconstrained language models can produce unsupported claims.
